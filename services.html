@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Marty Digitals - Services</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffff00",
+                        "background-light": "#ffffff",
+                        "background-dark": "#18181b",
+                        "surface-light": "#fcfcf8",
+                        "text-main": "#1d1d0c",
+                        "text-muted": "#5c5c50",
+                    },
+                    fontFamily: {
+                        "display": ["Epilogue", "sans-serif"],
+                        "body": ["Epilogue", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "2rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #d4d4d4;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-text-main antialiased selection:bg-primary selection:text-black">
+    <nav class="sticky top-0 z-50 w-full border-b border-[#f4f4e6] bg-background-light/95 backdrop-blur-sm">
+        <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-8">
+            <div class="flex items-center gap-3">
+                <div class="flex size-9 items-center justify-center rounded-lg bg-primary text-black">
+                    <span class="font-black text-lg leading-none font-display">M</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight text-text-main">Marty Digitals</h1>
+            </div>
+            <div class="hidden items-center gap-10 md:flex">
+                <a class="text-sm font-medium text-text-main transition-colors hover:text-text-muted" href="#">Work</a>
+                <a class="text-sm font-medium text-text-main transition-colors hover:text-text-muted"
+                    href="#">Services</a>
+                <a class="text-sm font-medium text-text-main transition-colors hover:text-text-muted" href="#">About</a>
+                <a class="text-sm font-medium text-text-main transition-colors hover:text-text-muted"
+                    href="#">Contact</a>
+            </div>
+            <button
+                class="hidden rounded-xl bg-primary px-6 py-2.5 text-sm font-bold text-black transition-transform hover:scale-105 active:scale-95 md:block">
+                Start a Project
+            </button>
+            <button class="block md:hidden text-text-main">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+    <header class="relative overflow-hidden px-6 pt-24 pb-32 lg:px-8 lg:pt-32">
+        <div class="mx-auto max-w-7xl">
+            <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+                <div class="max-w-3xl">
+                    <div
+                        class="mb-6 inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-surface-light px-4 py-1.5">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75"></span>
+                            <span class="relative inline-flex h-2 w-2 rounded-full bg-[#cccc00]"></span>
+                        </span>
+                        <span class="text-xs font-bold uppercase tracking-wide text-text-muted">Our Expertise</span>
+                    </div>
+                    <h2
+                        class="text-5xl font-black leading-[1.1] tracking-tighter text-text-main sm:text-7xl lg:text-8xl">
+                        Refining the <br />
+                        <span class="relative inline-block">
+                            Digital Landscape
+                            <svg class="absolute -bottom-2 left-0 -z-10 h-3 w-full text-primary opacity-60"
+                                preserveAspectRatio="none" viewBox="0 0 100 10">
+                                <path d="M0 5 Q 50 10 100 5" fill="none" stroke="currentColor" stroke-width="8"></path>
+                            </svg>
+                        </span>
+                    </h2>
+                </div>
+                <div class="max-w-md pb-4">
+                    <p class="text-lg leading-relaxed text-text-muted">
+                        We don't just build websites; we engineer digital experiences. Blending pixel-perfect precision
+                        with creative allure to build brands that matter in a noisy world.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div
+            class="absolute -right-20 top-20 -z-10 h-96 w-96 rounded-full bg-gradient-to-br from-primary/20 to-transparent blur-3xl">
+        </div>
+    </header>
+    <main class="mx-auto flex max-w-7xl flex-col gap-24 px-6 pb-32 lg:gap-32 lg:px-8">
+        <section class="group grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+            <div class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-neutral-100">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Abstract smooth flowing liquid shapes in white and grey"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDis8A0kkU6SMsLQUY2zKaug6FpPnfnYJGUiglbvQAbdzmRwPWN9giEQvTRKN5RwQahDG_Z5xZvn4KIvCIpaMFNLPklneQNl2DYJVyDkusbJ9nQMBxB5gZuEtskZQUUpS1W-cv-3Cp_eqA0nRx0UANPAP8gRDNzUItp3o30SmBpsVXAtztQzRosRhaH8HFcDKzBkt_3NVUpGZ4b0w22EYhOpVX0OpTf3Hmqa3MOjGJ2ztTN5xBPkNf9NiUaJ_hHJqb5Cj4c4uQjJal');">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                <div class="absolute bottom-6 left-6 rounded-xl bg-white p-4 shadow-lg">
+                    <span class="material-symbols-outlined text-4xl text-black">layers</span>
+                </div>
+            </div>
+            <div class="flex flex-col justify-center">
+                <h3 class="mb-4 text-3xl font-bold tracking-tight text-text-main lg:text-4xl">UI/UX Design</h3>
+                <p class="mb-8 text-lg text-text-muted">
+                    Crafting intuitive journeys that convert users into loyal customers. We focus on empathy-driven
+                    design that looks beautiful and works flawlessly across every device.
+                </p>
+                <div class="mb-8 border-l-2 border-primary pl-6">
+                    <p class="text-base italic text-text-main">"Design is not just what it looks like and feels like.
+                        Design is how it works."</p>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Wireframing</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Prototyping</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Design
+                        Systems</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">User
+                        Research</span>
+                </div>
+            </div>
+        </section>
+        <section class="group grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+            <div class="order-2 flex flex-col justify-center lg:order-1">
+                <h3 class="mb-4 text-3xl font-bold tracking-tight text-text-main lg:text-4xl">Full-Stack Development
+                </h3>
+                <p class="mb-8 text-lg text-text-muted">
+                    Performance meets pixel-perfection. We build robust, scalable applications using modern technologies
+                    that ensure speed, security, and future-proof architecture.
+                </p>
+                <ul class="mb-8 space-y-3">
+                    <li class="flex items-center gap-3 text-text-main">
+                        <span
+                            class="flex size-6 items-center justify-center rounded-full bg-primary/30 text-xs text-black">
+                            <span class="material-symbols-outlined text-sm font-bold">check</span>
+                        </span>
+                        Headless CMS Integration
+                    </li>
+                    <li class="flex items-center gap-3 text-text-main">
+                        <span
+                            class="flex size-6 items-center justify-center rounded-full bg-primary/30 text-xs text-black">
+                            <span class="material-symbols-outlined text-sm font-bold">check</span>
+                        </span>
+                        API Development &amp; Integration
+                    </li>
+                    <li class="flex items-center gap-3 text-text-main">
+                        <span
+                            class="flex size-6 items-center justify-center rounded-full bg-primary/30 text-xs text-black">
+                            <span class="material-symbols-outlined text-sm font-bold">check</span>
+                        </span>
+                        Scalable Cloud Architecture
+                    </li>
+                </ul>
+                <div class="flex flex-wrap gap-3">
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">React
+                        / Next.js</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Node.js</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">PostgreSQL</span>
+                </div>
+            </div>
+            <div class="relative order-1 aspect-[4/3] w-full overflow-hidden rounded-2xl bg-neutral-100 lg:order-2">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                    data-alt="3D abstract geometric shapes floating in dark space"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDF4obOUzXTdQQ9z33nVRd4RFQQI2h2o_t6c_-fRg5O2wRW2bKXuythRtM30TsyPBtDwA5Eb-khfxho9JtZE6D24RQybWuWuxOsN14cYYZmZB68s1qGpcwWvYGwOOM7eFvFCn3TKt-Tt1Ow36aK1_ap886CaWo4aHgqSBgq8HtOgqHzDo-ZSgEEwV627UqyjBxPxqVceQ6cZFFDbBoibLzR_-qq9psT1aZCtXCrO_EsvTMswZh1cnjYhfRffU0cuA3q2vX2bnyrA87y');">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                <div class="absolute bottom-6 right-6 rounded-xl bg-primary p-4 shadow-lg">
+                    <span class="material-symbols-outlined text-4xl text-black">terminal</span>
+                </div>
+            </div>
+        </section>
+        <section class="group grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+            <div class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-neutral-100">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Abstract light trails representing speed and data"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC9YGMrHwXLtlNkHs9F3Eyimz5r-cyG6PZoj8whMiQBhKao5aZPsdtDlO3saFC6VPwjN_ep7cntmLft55gsBaNqIgErg1AwpLznqfviZn1DS6QD4MpAsE0JB7-iVWfcAhNGnFsBbOmtmYZTXp8nMD5P5_-1czB_zmp4F0Mz83z-PKF_9eELCS8O48W4AQMNxw_HxLFC4fsl5QcXq8hLzUYyanCYEokcfamNbTkCNnvoZCpTWp--i_yxWqmwXks4wg9aQ7Af4cc8jiqz');">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                <div class="absolute top-6 right-6 rounded-xl bg-white p-4 shadow-lg">
+                    <span class="material-symbols-outlined text-4xl text-black">trending_up</span>
+                </div>
+            </div>
+            <div class="flex flex-col justify-center">
+                <h3 class="mb-4 text-3xl font-bold tracking-tight text-text-main lg:text-4xl">SEO &amp; Performance</h3>
+                <p class="mb-8 text-lg text-text-muted">
+                    Visibility engineered for growth. We optimize every line of code and content strategy to ensure you
+                    rank higher and load faster.
+                </p>
+                <div class="grid grid-cols-2 gap-4 mb-8">
+                    <div class="rounded-xl bg-surface-light p-4 border border-neutral-100">
+                        <h4 class="font-bold text-2xl text-text-main mb-1">98+</h4>
+                        <p class="text-sm text-text-muted">Google PageSpeed Score</p>
+                    </div>
+                    <div class="rounded-xl bg-surface-light p-4 border border-neutral-100">
+                        <h4 class="font-bold text-2xl text-text-main mb-1">3x</h4>
+                        <p class="text-sm text-text-muted">Average Traffic Growth</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Technical
+                        Audits</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Keyword
+                        Strategy</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Core
+                        Web Vitals</span>
+                </div>
+            </div>
+        </section>
+        <section class="group grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+            <div class="order-2 flex flex-col justify-center lg:order-1">
+                <h3 class="mb-4 text-3xl font-bold tracking-tight text-text-main lg:text-4xl">Brand Strategy</h3>
+                <p class="mb-8 text-lg text-text-muted">
+                    Defining your voice in a crowded room. We help you articulate your why, find your audience, and
+                    position your brand for long-term relevance.
+                </p>
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-start gap-4">
+                        <span class="mt-1 material-symbols-outlined text-black">psychology</span>
+                        <div>
+                            <h4 class="font-bold text-text-main">Market Positioning</h4>
+                            <p class="text-sm text-text-muted">Identifying the gap only you can fill.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="mt-1 material-symbols-outlined text-black">palette</span>
+                        <div>
+                            <h4 class="font-bold text-text-main">Visual Identity</h4>
+                            <p class="text-sm text-text-muted">Logos, colors, and systems that speak volumes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Tone
+                        of Voice</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Brand
+                        Guidelines</span>
+                    <span
+                        class="rounded-lg bg-surface-light border border-neutral-200 px-4 py-2 text-sm font-semibold text-text-main">Competitive
+                        Analysis</span>
+                </div>
+            </div>
+            <div class="relative order-1 aspect-[4/3] w-full overflow-hidden rounded-2xl bg-neutral-100 lg:order-2">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Clean minimalist architectural 3D render with yellow accent"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDuwFcWlr7U9fFSrhGB8-vO8zT74MYGxBM3KKDEPg5gLPISByfBZ14TNyGM_QnqoUWrmfvACQy3OzqAw4zRfcwCNSZHUSKbfawF46n58Ty2SRSw1HePFE7eDVCGJs8a4IwijCIsiZ930YQgStyhTfiRGPdkWkURC9S6gywnGotS5P8DFD3TbiQHk5foQFFJaFhVM8B9a1TfdU8DqxlbPgnr4HPOoXxU3FoVi1QCjt3U6MuTTW6rxdMlL6F0z2DM1Q4WzgDec7hnj_kr');">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                <div class="absolute bottom-6 left-6 rounded-xl bg-white p-4 shadow-lg">
+                    <span class="material-symbols-outlined text-4xl text-black">diamond</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <section class="bg-surface-light py-24">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div class="mb-16 text-center">
+                <h2 class="text-3xl font-bold tracking-tight text-text-main sm:text-4xl">From Concept to Launch</h2>
+                <p class="mt-4 text-lg text-text-muted">Our proven methodology ensures nothing gets lost in translation.
+                </p>
+            </div>
+            <div class="relative">
+                <div class="absolute left-0 top-8 hidden h-0.5 w-full bg-neutral-200 lg:block"></div>
+                <div class="grid gap-12 lg:grid-cols-4 lg:gap-8">
+                    <div class="relative flex flex-col items-center text-center lg:items-start lg:text-left group">
+                        <div
+                            class="relative z-10 mb-6 flex size-16 items-center justify-center rounded-2xl border-4 border-surface-light bg-black text-white shadow-xl transition-colors group-hover:bg-primary group-hover:text-black">
+                            <span class="text-xl font-bold">01</span>
+                        </div>
+                        <h3 class="mb-2 text-xl font-bold text-text-main">Discovery &amp; Audit</h3>
+                        <p class="text-sm leading-relaxed text-text-muted">We dive deep into your business goals, user
+                            needs, and current analytics to set the foundation.</p>
+                    </div>
+                    <div class="relative flex flex-col items-center text-center lg:items-start lg:text-left group">
+                        <div
+                            class="relative z-10 mb-6 flex size-16 items-center justify-center rounded-2xl border-4 border-surface-light bg-white text-black shadow-xl ring-1 ring-neutral-200 transition-colors group-hover:bg-primary group-hover:ring-0">
+                            <span class="text-xl font-bold">02</span>
+                        </div>
+                        <h3 class="mb-2 text-xl font-bold text-text-main">Strategy &amp; Design</h3>
+                        <p class="text-sm leading-relaxed text-text-muted">Visualizing the solution with wireframes,
+                            high-fidelity mockups, and a roadmap for success.</p>
+                    </div>
+                    <div class="relative flex flex-col items-center text-center lg:items-start lg:text-left group">
+                        <div
+                            class="relative z-10 mb-6 flex size-16 items-center justify-center rounded-2xl border-4 border-surface-light bg-white text-black shadow-xl ring-1 ring-neutral-200 transition-colors group-hover:bg-primary group-hover:ring-0">
+                            <span class="text-xl font-bold">03</span>
+                        </div>
+                        <h3 class="mb-2 text-xl font-bold text-text-main">Development</h3>
+                        <p class="text-sm leading-relaxed text-text-muted">Coding the solution with clean, efficient
+                            code. Rigorous testing across devices and browsers.</p>
+                    </div>
+                    <div class="relative flex flex-col items-center text-center lg:items-start lg:text-left group">
+                        <div
+                            class="relative z-10 mb-6 flex size-16 items-center justify-center rounded-2xl border-4 border-surface-light bg-white text-black shadow-xl ring-1 ring-neutral-200 transition-colors group-hover:bg-primary group-hover:ring-0">
+                            <span class="text-xl font-bold">04</span>
+                        </div>
+                        <h3 class="mb-2 text-xl font-bold text-text-main">Launch &amp; Scale</h3>
+                        <p class="text-sm leading-relaxed text-text-muted">Deploying to live servers, monitoring
+                            performance, and iterating for continuous growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black pt-24 pb-12 text-white overflow-hidden">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div
+                class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-10 mb-20 border-b border-white/10 pb-16">
+                <div class="max-w-2xl">
+                    <h2 class="text-5xl md:text-7xl font-bold tracking-tighter mb-6 leading-tight">Let's build something
+                        <span class="text-primary">extraordinary.</span></h2>
+                    <p class="text-xl text-neutral-400">Transforming ideas into digital reality. We are ready when you
+                        are.</p>
+                </div>
+                <div>
+                    <a class="inline-flex items-center justify-center h-14 px-10 rounded-xl bg-primary text-black font-bold text-lg transition-all hover:bg-[#e6e600] hover:scale-105 hover:shadow-[0_0_20px_rgba(255,255,0,0.3)]"
+                        href="#">
+                        Start a Project
+                    </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 pb-16">
+                <div class="space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="flex size-10 items-center justify-center rounded-lg bg-white text-black">
+                            <span class="font-black text-xl leading-none font-display">M</span>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tight text-white">Marty Digitals</span>
+                    </div>
+                    <p class="text-neutral-400 text-sm leading-relaxed">
+                        A premium digital agency focused on web design, development, and brand strategy.
+                        High-performance solutions for modern brands.
+                    </p>
+                    <div class="flex gap-4 pt-2">
+                        <a class="text-neutral-400 hover:text-primary transition-colors" href="#">
+                            <span class="sr-only">Twitter</span>
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+                                </path>
+                            </svg>
+                        </a>
+                        <a class="text-neutral-400 hover:text-primary transition-colors" href="#">
+                            <span class="sr-only">Instagram</span>
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path clip-rule="evenodd"
+                                    d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.468 2.373c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"
+                                    fill-rule="evenodd"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white mb-6 uppercase tracking-wider text-xs">Explore</h3>
+                    <ul class="space-y-4 text-neutral-400">
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">Work</a></li>
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">Services</a></li>
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">About</a></li>
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white mb-6 uppercase tracking-wider text-xs">Services</h3>
+                    <ul class="space-y-4 text-neutral-400">
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">UI/UX Design</a></li>
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">Web Development</a></li>
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">SEO &amp; Analytics</a>
+                        </li>
+                        <li><a class="hover:text-primary transition-colors text-sm" href="#">Brand Strategy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-white mb-6 uppercase tracking-wider text-xs">Contact</h3>
+                    <ul class="space-y-4 text-neutral-400">
+                        <li><a class="hover:text-primary transition-colors text-sm"
+                                href="mailto:hello@martydigitals.com">hello@martydigitals.com</a></li>
+                        <li><span class="block text-sm">+1 (555) 123-4567</span></li>
+                        <li><span class="block text-sm">123 Design Avenue<br />New York, NY 10001</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-neutral-500">
+                <p>© 2024 Marty Digitals. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+                    <a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

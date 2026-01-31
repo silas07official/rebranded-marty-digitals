@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html class="" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Marty Digitals</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&amp;family=Noto+Sans:wght@300..700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffea00",
+                        "background-light": "#ffffff",
+                        "background-dark": "#181810",
+                        "surface-dark": "#232317",
+                        "border-dark": "#3a3927",
+                        "input-bg": "#28271b",
+                        "input-border": "#565339",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #181810;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #3a3927;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #565339;
+        }
+
+        /* Custom selection color */
+        ::selection {
+            background-color: #ffea00;
+            color: #181810;
+        }
+
+        /* Map placeholder pattern */
+        .map-pattern {
+            background-color: #1a1a1a;
+            background-image: radial-gradient(#333 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-dark text-white font-display antialiased overflow-x-hidden selection:bg-primary selection:text-black">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root">
+        <!-- Navbar -->
+        <header
+            class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-border-dark bg-background-dark/95 backdrop-blur-sm px-6 py-4 lg:px-10 lg:py-4">
+            <div class="flex items-center gap-4 text-white">
+                <div class="size-6 text-primary">
+                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                            fill="currentColor"></path>
+                    </svg>
+                </div>
+                <h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Marty Digitals</h2>
+            </div>
+            <!-- Desktop Nav -->
+            <div class="hidden lg:flex flex-1 justify-end gap-8 items-center">
+                <nav class="flex items-center gap-9">
+                    <a class="text-white/80 hover:text-primary transition-colors text-sm font-medium" href="#">Work</a>
+                    <a class="text-white/80 hover:text-primary transition-colors text-sm font-medium"
+                        href="#">Services</a>
+                    <a class="text-white/80 hover:text-primary transition-colors text-sm font-medium" href="#">About</a>
+                    <a class="text-white/80 hover:text-primary transition-colors text-sm font-medium"
+                        href="#">Contact</a>
+                </nav>
+                <button
+                    class="flex cursor-pointer items-center justify-center overflow-hidden rounded bg-primary text-background-dark h-10 px-5 text-sm font-bold hover:bg-white transition-colors duration-300">
+                    <span class="truncate">Start a Project</span>
+                </button>
+            </div>
+            <!-- Mobile Menu Icon -->
+            <div class="lg:hidden text-white">
+                <span class="material-symbols-outlined cursor-pointer">menu</span>
+            </div>
+        </header>
+        <main class="flex-grow">
+            <div class="layout-container flex flex-col justify-center">
+                <!-- Main Grid Layout -->
+                <div class="grid lg:grid-cols-12 min-h-[calc(100vh-80px)]">
+                    <!-- Left Section: Copy & Info -->
+                    <div
+                        class="lg:col-span-5 flex flex-col justify-between p-6 pt-12 lg:p-16 lg:pt-24 border-b lg:border-b-0 lg:border-r border-border-dark relative">
+                        <div class="flex flex-col gap-8 relative z-10">
+                            <div
+                                class="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-widest text-xs mb-4">
+                                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                                Currently Accepting New Projects
+                            </div>
+                            <h1
+                                class="text-white text-5xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase max-w-xl">
+                                Let's build <span
+                                    class="text-transparent bg-clip-text bg-gradient-to-br from-white to-white/50">something</span>
+                                extraordinary
+                            </h1>
+                            <p class="text-white/60 text-lg font-normal leading-relaxed max-w-md font-body mt-4">
+                                We help ambitious brands define their digital future. Ready to elevate your presence?
+                                Tell us about your vision.
+                            </p>
+                            <div
+                                class="flex flex-col gap-6 mt-8 p-6 bg-surface-dark/50 border border-border-dark rounded-lg backdrop-blur-sm">
+                                <div class="flex items-start gap-4 group cursor-pointer">
+                                    <div
+                                        class="mt-1 p-2 rounded bg-background-dark border border-border-dark group-hover:border-primary transition-colors text-primary">
+                                        <span class="material-symbols-outlined text-[20px]">location_on</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-white/50 uppercase tracking-wider mb-1">Headquarters</p>
+                                        <p class="text-white font-medium">123 Innovation Dr, Suite 400<br />Tech City,
+                                            TC 90210</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4 group cursor-pointer">
+                                    <div
+                                        class="mt-1 p-2 rounded bg-background-dark border border-border-dark group-hover:border-primary transition-colors text-primary">
+                                        <span class="material-symbols-outlined text-[20px]">mail</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-white/50 uppercase tracking-wider mb-1">Email Us</p>
+                                        <p class="text-white font-medium">hello@martydigitals.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4 group cursor-pointer">
+                                    <div
+                                        class="mt-1 p-2 rounded bg-background-dark border border-border-dark group-hover:border-primary transition-colors text-primary">
+                                        <span class="material-symbols-outlined text-[20px]">call</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-white/50 uppercase tracking-wider mb-1">Call Us</p>
+                                        <p class="text-white font-medium">+1 (555) 012-3456</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Social Proof -->
+                        <div class="mt-16 lg:mt-auto pt-8 border-t border-border-dark/50">
+                            <p class="text-xs text-white/40 uppercase tracking-wider mb-4">Trusted by industry leaders
+                            </p>
+                            <div
+                                class="flex flex-wrap gap-8 items-center opacity-40 grayscale hover:grayscale-0 transition-all duration-500">
+                                <!-- Placeholders for logos -->
+                                <div class="h-8 flex items-center">
+                                    <span class="text-xl font-bold font-display tracking-tight">ACME</span>
+                                </div>
+                                <div class="h-8 flex items-center">
+                                    <span class="text-xl font-bold font-serif italic">Globex</span>
+                                </div>
+                                <div class="h-8 flex items-center">
+                                    <span
+                                        class="text-lg font-black tracking-widest uppercase border-2 border-current px-1">Umbrella</span>
+                                </div>
+                                <div class="h-8 flex items-center">
+                                    <span class="text-xl font-bold font-mono">Soylent</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right Section: Form -->
+                    <div
+                        class="lg:col-span-7 bg-surface-dark flex flex-col justify-center p-6 lg:p-16 xl:p-24 relative overflow-hidden">
+                        <!-- Decorative bg element -->
+                        <div
+                            class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-[100px] pointer-events-none">
+                        </div>
+                        <div class="relative z-10 max-w-2xl mx-auto w-full">
+                            <h3 class="text-2xl font-bold mb-8 flex items-center gap-3">
+                                <span
+                                    class="flex items-center justify-center w-8 h-8 rounded-full border border-primary text-primary text-sm">01</span>
+                                Project Inquiry
+                            </h3>
+                            <form class="flex flex-col gap-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <label class="flex flex-col gap-2">
+                                        <span class="text-sm font-medium text-white/80 ml-1">Name</span>
+                                        <input
+                                            class="w-full bg-input-bg border border-input-border rounded h-14 px-4 text-white placeholder:text-white/20 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all font-body"
+                                            placeholder="John Doe" type="text" />
+                                    </label>
+                                    <label class="flex flex-col gap-2">
+                                        <span class="text-sm font-medium text-white/80 ml-1">Work Email</span>
+                                        <input
+                                            class="w-full bg-input-bg border border-input-border rounded h-14 px-4 text-white placeholder:text-white/20 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all font-body"
+                                            placeholder="john@company.com" type="email" />
+                                    </label>
+                                </div>
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <label class="flex flex-col gap-2">
+                                        <span class="text-sm font-medium text-white/80 ml-1">Website URL</span>
+                                        <input
+                                            class="w-full bg-input-bg border border-input-border rounded h-14 px-4 text-white placeholder:text-white/20 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all font-body"
+                                            placeholder="https://" type="url" />
+                                    </label>
+                                    <label class="flex flex-col gap-2">
+                                        <span class="text-sm font-medium text-white/80 ml-1">Service Interest</span>
+                                        <div class="relative">
+                                            <select
+                                                class="w-full bg-input-bg border border-input-border rounded h-14 px-4 text-white focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary appearance-none cursor-pointer font-body">
+                                                <option>Web Design &amp; Dev</option>
+                                                <option>Branding &amp; Identity</option>
+                                                <option>Digital Marketing</option>
+                                                <option>Consulting</option>
+                                            </select>
+                                            <span
+                                                class="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-white/50 material-symbols-outlined">expand_more</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="flex flex-col gap-3 mt-2">
+                                    <span class="text-sm font-medium text-white/80 ml-1">Estimated Budget</span>
+                                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                        <label class="cursor-pointer relative">
+                                            <input class="peer sr-only" name="budget" type="radio" />
+                                            <div
+                                                class="h-14 flex items-center justify-center rounded border border-input-border bg-input-bg text-sm font-medium text-white/70 transition-all hover:border-white/40 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary peer-checked:font-bold">
+                                                $5k - $10k
+                                            </div>
+                                        </label>
+                                        <label class="cursor-pointer relative">
+                                            <input class="peer sr-only" name="budget" type="radio" />
+                                            <div
+                                                class="h-14 flex items-center justify-center rounded border border-input-border bg-input-bg text-sm font-medium text-white/70 transition-all hover:border-white/40 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary peer-checked:font-bold">
+                                                $10k - $25k
+                                            </div>
+                                        </label>
+                                        <label class="cursor-pointer relative">
+                                            <input class="peer sr-only" name="budget" type="radio" />
+                                            <div
+                                                class="h-14 flex items-center justify-center rounded border border-input-border bg-input-bg text-sm font-medium text-white/70 transition-all hover:border-white/40 peer-checked:border-primary peer-checked:bg-primary/10 peer-checked:text-primary peer-checked:font-bold">
+                                                $25k+
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="flex flex-col gap-2 mt-2">
+                                    <span class="text-sm font-medium text-white/80 ml-1">Project Details</span>
+                                    <textarea
+                                        class="w-full bg-input-bg border border-input-border rounded p-4 h-32 text-white placeholder:text-white/20 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all resize-none font-body"
+                                        placeholder="Tell us a bit more about your goals..."></textarea>
+                                </div>
+                                <button
+                                    class="mt-4 w-full h-14 bg-primary text-background-dark font-bold text-lg uppercase tracking-wide rounded hover:bg-white hover:scale-[1.01] active:scale-[0.99] transition-all duration-200 flex items-center justify-center gap-2 group"
+                                    type="button">
+                                    Send Proposal
+                                    <span
+                                        class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+                                </button>
+                                <p class="text-xs text-white/30 text-center mt-2 font-body">
+                                    By submitting this form, you agree to our privacy policy. We typically respond
+                                    within 24 hours.
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- Stylized Dark Map Section -->
+                <section
+                    class="w-full h-[400px] relative bg-[#121212] overflow-hidden border-t border-border-dark group">
+                    <!-- Map Image Placeholder -->
+                    <img alt="Dark styled map of city streets showing road networks"
+                        class="w-full h-full object-cover opacity-30 grayscale invert mix-blend-overlay transition-transform duration-[20s] group-hover:scale-110"
+                        data-location="Tech City"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJwgNkzwmyOMujlWbROuCodq7QHrdpXkEVbXXTCd5D6O2JjKG43XyohelaVa0xGfrcBq919w8zmoYXxYJSzoiFC0sws6or_srlxWEgcKCayfTezKP8DDLTvsj2K2D09ILxKhcmT5a4LowlrH_dad2CVsjXr4FQKTGZMPIZHnfK3lDv3D7TmgUHiNAizh56WCIgnlRLIp_pn_EzJ0ng-C_tHfTaWH_bvPkx_PKzRQpLyHhrXQG0CEe5yKhaqh2quAj4EitUNuV2AHyB" />
+                    <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent">
+                    </div>
+                    <!-- Map Pin / Location Card Overlay -->
+                    <div
+                        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center gap-4">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-primary/30 rounded-full animate-ping"></div>
+                            <div
+                                class="relative z-10 bg-primary text-background-dark p-3 rounded-full shadow-[0_0_20px_rgba(255,234,0,0.4)]">
+                                <span class="material-symbols-outlined block">apartment</span>
+                            </div>
+                        </div>
+                        <div
+                            class="bg-surface-dark/90 backdrop-blur border border-border-dark px-6 py-3 rounded text-center shadow-2xl transform transition-transform hover:-translate-y-1">
+                            <p class="text-primary font-bold text-sm tracking-wider uppercase">Marty Digitals HQ</p>
+                            <p class="text-white text-xs mt-1">Tech City, Innovation District</p>
+                        </div>
+                    </div>
+                </section>
+                <!-- Footer -->
+                <footer class="border-t border-border-dark bg-background-dark px-10 py-12">
+                    <div class="max-w-[960px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+                        <div class="flex items-center gap-2 text-white/50">
+                            <div class="size-5 grayscale opacity-50">
+                                <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                                        fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <span class="text-sm font-medium">© 2024 Marty Digitals.</span>
+                        </div>
+                        <div class="flex gap-8">
+                            <a class="text-white/40 hover:text-primary transition-colors text-sm" href="#">Privacy</a>
+                            <a class="text-white/40 hover:text-primary transition-colors text-sm" href="#">Terms</a>
+                            <a class="text-white/40 hover:text-primary transition-colors text-sm" href="#">Sitemap</a>
+                        </div>
+                        <div class="flex gap-4">
+                            <a class="w-10 h-10 rounded-full border border-border-dark flex items-center justify-center text-white/60 hover:border-primary hover:text-primary hover:bg-primary/10 transition-all"
+                                href="#">
+                                <span class="text-xs font-bold">In</span>
+                            </a>
+                            <a class="w-10 h-10 rounded-full border border-border-dark flex items-center justify-center text-white/60 hover:border-primary hover:text-primary hover:bg-primary/10 transition-all"
+                                href="#">
+                                <span class="text-xs font-bold">X</span>
+                            </a>
+                            <a class="w-10 h-10 rounded-full border border-border-dark flex items-center justify-center text-white/60 hover:border-primary hover:text-primary hover:bg-primary/10 transition-all"
+                                href="#">
+                                <span class="text-xs font-bold">Ig</span>
+                            </a>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

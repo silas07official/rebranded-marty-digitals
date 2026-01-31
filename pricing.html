@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Marty Digitals Pricing Plans</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ffea00",
+                        "background-light": "#ffffff",
+                        "background-dark": "#22252a",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-[#181810] dark:text-white transition-colors duration-200">
+    <!-- Header / TopNavBar -->
+    <header
+        class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-solid border-[#f5f4f0] dark:border-[#3a3d42] px-6 lg:px-20 py-4">
+        <div class="max-w-[1200px] mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3 text-[#181810] dark:text-white">
+                <div class="size-8 text-primary">
+                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z">
+                        </path>
+                    </svg>
+                </div>
+                <h2 class="text-xl font-bold leading-tight tracking-tight uppercase">Marty Digitals</h2>
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Services</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Portfolio</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Process</a>
+                <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">About</a>
+            </nav>
+            <div class="flex items-center gap-4">
+                <button
+                    class="bg-primary hover:bg-black hover:text-primary text-black px-6 py-2.5 rounded-lg text-sm font-bold tracking-tight transition-all">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="flex flex-col items-center w-full">
+        <!-- Hero Section -->
+        <section class="w-full max-w-[1200px] px-6 pt-20 pb-10 text-center">
+            <h1 class="text-[#181810] dark:text-white tracking-tight text-5xl md:text-7xl font-bold leading-none mb-6">
+                Transparent Pricing <br /><span class="text-primary">for Growth</span>
+            </h1>
+            <p class="text-lg text-[#181810]/70 dark:text-white/70 max-w-2xl mx-auto mb-10">
+                Premium web design that scales with your ambition. Choose a plan that fits your current stage and
+                upgrade as you grow.
+            </p>
+            <!-- Segmented Buttons (Billing Toggle) -->
+            <div class="flex justify-center mb-12">
+                <div class="flex h-12 w-64 items-center justify-center rounded-xl bg-[#f5f4f0] dark:bg-[#2d3036] p-1.5">
+                    <label
+                        class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-sm text-sm font-bold transition-all">
+                        <span class="truncate">Monthly</span>
+                        <input class="invisible w-0" name="billing" type="radio" value="Monthly" />
+                    </label>
+                    <label
+                        class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-sm text-sm font-bold transition-all">
+                        <span class="truncate">Yearly <span
+                                class="text-green-600 dark:text-green-400 text-[10px] ml-1">-20%</span></span>
+                        <input checked="" class="invisible w-0" name="billing" type="radio" value="Yearly" />
+                    </label>
+                </div>
+            </div>
+        </section>
+        <!-- Pricing Cards Section -->
+        <section class="w-full max-w-[1200px] px-6 pb-24">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Starter Plan -->
+                <div
+                    class="flex flex-col gap-8 rounded-xl border border-solid border-[#e7e6da] dark:border-[#3a3d42] bg-white dark:bg-[#2d3036] p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex flex-col gap-2">
+                        <h2 class="text-xl font-bold">Starter</h2>
+                        <p class="text-sm text-[#8d895e] dark:text-white/50">Ideal for personal projects &amp; MVPs</p>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-5xl font-black tracking-tighter">$999</span>
+                            <span class="text-base font-bold text-[#8d895e]">/mo</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full h-12 rounded-lg bg-[#f5f4f0] dark:bg-[#3a3d42] hover:bg-black hover:text-white dark:hover:bg-primary dark:hover:text-black font-bold transition-all">
+                        Get Started
+                    </button>
+                    <ul class="flex flex-col gap-4 border-t border-[#f5f4f0] dark:border-[#3a3d42] pt-6">
+                        <li class="flex items-center gap-3 text-sm">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Basic Web Presence
+                        </li>
+                        <li class="flex items-center gap-3 text-sm">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Essential Features
+                        </li>
+                        <li class="flex items-center gap-3 text-sm">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Standard Support
+                        </li>
+                        <li class="flex items-center gap-3 text-sm opacity-40 grayscale">
+                            <span class="material-symbols-outlined">cancel</span>
+                            SEO Optimization
+                        </li>
+                    </ul>
+                </div>
+                <!-- Professional Plan (Featured) -->
+                <div
+                    class="flex flex-col gap-8 rounded-xl border-2 border-solid border-primary bg-white dark:bg-[#2d3036] p-8 shadow-2xl relative transform md:-translate-y-4">
+                    <div
+                        class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-black text-[10px] font-black uppercase tracking-widest px-4 py-1.5 rounded-full">
+                        Most Popular
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <h2 class="text-xl font-bold">Professional</h2>
+                        <p class="text-sm text-[#8d895e] dark:text-white/50">For growing businesses &amp; startups</p>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-5xl font-black tracking-tighter text-black dark:text-white">$2,499</span>
+                            <span class="text-base font-bold text-[#8d895e]">/mo</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full h-12 rounded-lg bg-primary hover:bg-black hover:text-primary text-black font-black transition-all">
+                        Get Started Now
+                    </button>
+                    <ul class="flex flex-col gap-4 border-t border-[#f5f4f0] dark:border-[#3a3d42] pt-6">
+                        <li class="flex items-center gap-3 text-sm font-bold">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Full UI/UX Design
+                        </li>
+                        <li class="flex items-center gap-3 text-sm font-bold">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            SEO Optimization
+                        </li>
+                        <li class="flex items-center gap-3 text-sm font-bold">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            CMS Integration
+                        </li>
+                        <li class="flex items-center gap-3 text-sm font-bold">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Priority Support
+                        </li>
+                    </ul>
+                </div>
+                <!-- Enterprise Plan -->
+                <div
+                    class="flex flex-col gap-8 rounded-xl border border-solid border-[#e7e6da] dark:border-[#3a3d42] bg-white dark:bg-[#2d3036] p-8 hover:shadow-xl transition-shadow">
+                    <div class="flex flex-col gap-2">
+                        <h2 class="text-xl font-bold">Enterprise</h2>
+                        <p class="text-sm text-[#8d895e] dark:text-white/50">Custom solutions for heavy scale</p>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-5xl font-black tracking-tighter">Custom</span>
+                        </div>
+                    </div>
+                    <button
+                        class="w-full h-12 rounded-lg bg-[#f5f4f0] dark:bg-[#3a3d42] hover:bg-black hover:text-white dark:hover:bg-primary dark:hover:text-black font-bold transition-all">
+                        Contact Us
+                    </button>
+                    <ul class="flex flex-col gap-4 border-t border-[#f5f4f0] dark:border-[#3a3d42] pt-6">
+                        <li class="flex items-center gap-3 text-sm">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Custom Strategy
+                        </li>
+                        <li class="flex items-center gap-3 text-sm">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Dedicated Strategist
+                        </li>
+                        <li class="flex items-center gap-3 text-sm">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            Full Scalability
+                        </li>
+                        <li class="flex items-center gap-3 text-sm">
+                            <span class="material-symbols-outlined text-primary">check_circle</span>
+                            24/7 Enterprise Support
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- Comparison Table Section -->
+        <section class="w-full max-w-[1200px] px-6 pb-24">
+            <h2 class="text-3xl font-bold mb-10 text-center uppercase tracking-tighter">Detailed Comparison</h2>
+            <div class="overflow-x-auto rounded-xl border border-[#e7e6da] dark:border-[#3a3d42]">
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-[#f5f4f0] dark:bg-[#2d3036]">
+                        <tr>
+                            <th class="p-6 text-sm font-bold uppercase tracking-wider">Features</th>
+                            <th class="p-6 text-sm font-bold uppercase tracking-wider">Starter</th>
+                            <th class="p-6 text-sm font-bold uppercase tracking-wider text-primary">Professional</th>
+                            <th class="p-6 text-sm font-bold uppercase tracking-wider">Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#f5f4f0] dark:divide-[#3a3d42]">
+                        <tr>
+                            <td class="p-6 text-sm font-medium">Design Revisions</td>
+                            <td class="p-6 text-sm text-[#8d895e]">2 Rounds</td>
+                            <td class="p-6 text-sm font-bold">Unlimited</td>
+                            <td class="p-6 text-sm text-[#8d895e]">Custom</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-sm font-medium">Pages Included</td>
+                            <td class="p-6 text-sm text-[#8d895e]">Up to 5</td>
+                            <td class="p-6 text-sm font-bold">Up to 20</td>
+                            <td class="p-6 text-sm text-[#8d895e]">Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-sm font-medium">Analytics Dashboard</td>
+                            <td class="p-6 text-sm text-[#8d895e]"><span
+                                    class="material-symbols-outlined text-red-400">close</span></td>
+                            <td class="p-6 text-sm font-bold"><span
+                                    class="material-symbols-outlined text-primary">check</span></td>
+                            <td class="p-6 text-sm text-[#8d895e]"><span
+                                    class="material-symbols-outlined text-primary">check</span></td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-sm font-medium">Hosting &amp; Maintenance</td>
+                            <td class="p-6 text-sm text-[#8d895e]"><span
+                                    class="material-symbols-outlined text-primary">check</span></td>
+                            <td class="p-6 text-sm font-bold"><span
+                                    class="material-symbols-outlined text-primary">check</span></td>
+                            <td class="p-6 text-sm text-[#8d895e]"><span
+                                    class="material-symbols-outlined text-primary">check</span></td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 text-sm font-medium">Support Channel</td>
+                            <td class="p-6 text-sm text-[#8d895e]">Email</td>
+                            <td class="p-6 text-sm font-bold">Slack + Phone</td>
+                            <td class="p-6 text-sm text-[#8d895e]">Dedicated Manager</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <!-- FAQ Section -->
+        <section class="w-full max-w-[900px] px-6 pb-24">
+            <h2 class="text-3xl font-bold mb-12 text-center uppercase tracking-tighter">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="border-b border-[#f5f4f0] dark:border-[#3a3d42] pb-6">
+                    <button class="flex w-full items-center justify-between text-left group">
+                        <span class="text-xl font-bold group-hover:text-primary transition-colors">Can I switch plans
+                            anytime?</span>
+                        <span class="material-symbols-outlined">add</span>
+                    </button>
+                    <p class="mt-4 text-[#8d895e] dark:text-white/60 leading-relaxed">
+                        Absolutely. You can upgrade or downgrade your plan at any time. Changes will be reflected in
+                        your next billing cycle.
+                    </p>
+                </div>
+                <div class="border-b border-[#f5f4f0] dark:border-[#3a3d42] pb-6">
+                    <button class="flex w-full items-center justify-between text-left group">
+                        <span class="text-xl font-bold group-hover:text-primary transition-colors">Is website hosting
+                            included?</span>
+                        <span class="material-symbols-outlined">add</span>
+                    </button>
+                    <p class="mt-4 text-[#8d895e] dark:text-white/60 leading-relaxed">
+                        Yes, all our plans include managed premium hosting with SSL certificates and daily backups.
+                    </p>
+                </div>
+                <div class="border-b border-[#f5f4f0] dark:border-[#3a3d42] pb-6">
+                    <button class="flex w-full items-center justify-between text-left group">
+                        <span class="text-xl font-bold group-hover:text-primary transition-colors">What is the typical
+                            turnaround time?</span>
+                        <span class="material-symbols-outlined">add</span>
+                    </button>
+                    <p class="mt-4 text-[#8d895e] dark:text-white/60 leading-relaxed">
+                        Starter projects typically launch in 2-3 weeks. Professional and Enterprise timelines depend on
+                        complexity, usually ranging from 4-8 weeks.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-black text-white px-6 lg:px-20 py-20">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-3 text-primary mb-6">
+                    <div class="size-8">
+                        <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h2 class="text-xl font-bold uppercase tracking-tight">Marty Digitals</h2>
+                </div>
+                <p class="text-white/50 text-sm leading-relaxed mb-8">
+                    Crafting digital excellence through minimalist design and technical precision.
+                </p>
+                <div class="flex gap-4">
+                    <a class="size-10 rounded-lg border border-white/20 flex items-center justify-center hover:bg-primary hover:text-black transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">public</span>
+                    </a>
+                    <a class="size-10 rounded-lg border border-white/20 flex items-center justify-center hover:bg-primary hover:text-black transition-all"
+                        href="#">
+                        <span class="material-symbols-outlined text-sm">share</span>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Services</h4>
+                <ul class="space-y-4 text-sm text-white/70">
+                    <li><a class="hover:text-white transition-colors" href="#">UI/UX Design</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#">Web Development</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#">SEO Strategy</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#">CMS Implementation</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Company</h4>
+                <ul class="space-y-4 text-sm text-white/70">
+                    <li><a class="hover:text-white transition-colors" href="#">About Us</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#">Case Studies</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#">Process</a></li>
+                    <li><a class="hover:text-white transition-colors" href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 text-primary">Newsletter</h4>
+                <p class="text-sm text-white/70 mb-4">Get the latest digital trends in your inbox.</p>
+                <form class="flex flex-col gap-2">
+                    <input class="bg-white/10 border-none rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-primary"
+                        placeholder="Your Email" type="email" />
+                    <button
+                        class="bg-primary text-black font-bold py-3 rounded-lg text-sm hover:bg-white transition-all">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div
+            class="max-w-[1200px] mx-auto mt-20 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/40">
+            <p>© 2024 Marty Digitals. All rights reserved.</p>
+            <div class="flex gap-8">
+                <a class="hover:text-white" href="#">Privacy Policy</a>
+                <a class="hover:text-white" href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Marty Digitals - Premium Web Design Agency</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FBBF24",
+                        "primary-hover": "#D97706",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#0A0A0A",
+                        "surface-light": "#F9FAFB",
+                        "surface-dark": "#171717",
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                    },
+                },
+            },
+        };
+    </script>
+    <style type="text/tailwindcss">
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        .text-stroke-light {
+            -webkit-text-stroke: 1px #e5e7eb;
+            color: transparent;
+        }
+        .dark .text-stroke-dark {
+            -webkit-text-stroke: 1px #404040;
+            color: transparent;
+        }
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans transition-colors duration-300">
+    <nav
+        class="fixed w-full z-50 top-0 left-0 border-b border-gray-100 dark:border-gray-800 bg-background-light/80 dark:bg-background-dark/80 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="/" class="flex-shrink-0 flex items-center gap-3 cursor-pointer z-50">
+                    <div
+                        class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white shadow-lg shadow-primary/20">
+                        <span class="material-symbols-outlined font-bold text-2xl">bolt</span>
+                    </div>
+                    <span class="font-display font-bold text-2xl tracking-tight text-black dark:text-white">Marty
+                        Digitals</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-black dark:hover:text-white transition-colors"
+                        href="#home">Home</a>
+                    <a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-black dark:hover:text-white transition-colors"
+                        href="#services">Services</a>
+                    <a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-black dark:hover:text-white transition-colors"
+                        href="#portfolio">Work</a>
+                    <a class="bg-primary hover:bg-yellow-400 text-black px-6 py-2.5 rounded-full font-semibold text-sm transition-all transform hover:scale-105 shadow-lg shadow-yellow-500/20"
+                        href="#contact">
+                        Let's Talk
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center z-50">
+                    <button id="mobile-menu-btn"
+                        class="text-gray-600 dark:text-gray-300 hover:text-black dark:hover:text-white focus:outline-none">
+                        <span id="menu-icon" class="material-symbols-outlined text-3xl">menu</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu md:hidden fixed top-0 right-0 h-screen w-full bg-background-light dark:bg-background-dark">
+            <div class="flex flex-col items-center justify-center h-full space-y-8 px-8">
+                <a class="text-2xl font-semibold text-gray-600 dark:text-gray-300 hover:text-primary transition-colors mobile-link"
+                    href="#home">Home</a>
+                <a class="text-2xl font-semibold text-gray-600 dark:text-gray-300 hover:text-primary transition-colors mobile-link"
+                    href="#services">Services</a>
+                <a class="text-2xl font-semibold text-gray-600 dark:text-gray-300 hover:text-primary transition-colors mobile-link"
+                    href="#portfolio">Work</a>
+                <a class="bg-primary hover:bg-yellow-400 text-black px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105 shadow-lg shadow-yellow-500/20 mobile-link"
+                    href="#contact">
+                    Let's Talk
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden" id="home">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-float">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-gray-200 dark:bg-gray-800 rounded-full blur-3xl opacity-50">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div
+                class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gray-100 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 mb-8">
+                <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                <span class="text-xs font-semibold tracking-wide uppercase text-gray-600 dark:text-gray-300">Digital Solutions that work</span>
+            </div>
+            <h1
+                class="font-display text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-gray-900 dark:text-white mb-8 leading-[1.1]">
+                Digital experiences <br class="hidden md:block" />
+                that <span class="relative inline-block">
+                    <span class="relative z-10">convert</span>
+                    <span class="absolute bottom-2 left-0 w-full h-3 bg-primary/80 -rotate-2 z-0"></span>
+                </span>.
+            </h1>
+            <p class="max-w-2xl mx-auto text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-10 leading-relaxed">
+                We are Marty. A premium digital agency crafting world-class websites, seamless UI/UX, and data-driven
+                strategies for ambitious brands.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a class="w-full sm:w-auto px-8 py-4 bg-black dark:bg-white text-white dark:text-black font-bold rounded hover:bg-gray-800 dark:hover:bg-gray-200 transition-all flex items-center justify-center gap-2 group"
+                    href="#contact">
+                    Start Your Project
+                    <span
+                        class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+                <a class="w-full sm:w-auto px-8 py-4 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white font-medium rounded hover:bg-gray-50 dark:hover:bg-gray-800 transition-all"
+                    href="#portfolio">
+                    View Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-surface-light dark:bg-surface-dark relative" id="services">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-16 md:flex md:justify-between md:items-end">
+                <div class="max-w-xl">
+                    <h2 class="font-display text-3xl md:text-4xl font-bold mb-4">Our Expertise</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg">We don't just build websites; we build business
+                        solutions designed to grow with you.</p>
+                </div>
+                <div class="hidden md:block">
+                    <span class="material-symbols-outlined text-5xl text-primary opacity-50">grid_view</span>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="group p-8 bg-white dark:bg-background-dark border border-gray-100 dark:border-gray-800 rounded-xl hover:border-primary dark:hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1">
+                    <div
+                        class="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                        <span class="material-symbols-outlined text-2xl">layers</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold mb-3">UI/UX Design</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
+                        Intuitive interfaces and user-centric flows that keep your audience engaged and driving
+                        conversions.
+                    </p>
+                </div>
+                <div
+                    class="group p-8 bg-white dark:bg-background-dark border border-gray-100 dark:border-gray-800 rounded-xl hover:border-primary dark:hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1">
+                    <div
+                        class="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                        <span class="material-symbols-outlined text-2xl">code</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold mb-3">Web Development</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
+                        Robust, scalable code using modern frameworks. Fast loading speeds and pixel-perfect
+                        implementation.
+                    </p>
+                </div>
+                <div
+                    class="group p-8 bg-white dark:bg-background-dark border border-gray-100 dark:border-gray-800 rounded-xl hover:border-primary dark:hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1">
+                    <div
+                        class="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                        <span class="material-symbols-outlined text-2xl">trending_up</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold mb-3">SEO Optimization</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
+                        Technical and on-page SEO strategies to ensure your brand dominates search engine rankings.
+                    </p>
+                </div>
+                <div
+                    class="group p-8 bg-white dark:bg-background-dark border border-gray-100 dark:border-gray-800 rounded-xl hover:border-primary dark:hover:border-primary transition-all duration-300 hover:shadow-xl hover:shadow-primary/5 hover:-translate-y-1">
+                    <div
+                        class="w-12 h-12 bg-gray-50 dark:bg-gray-800 rounded-lg flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                        <span class="material-symbols-outlined text-2xl">lightbulb</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold mb-3">Digital Strategy</h3>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm leading-relaxed">
+                        Comprehensive roadmaps connecting your brand goals with actionable digital execution.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-background-light dark:bg-background-dark" id="portfolio">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-3xl md:text-5xl font-bold mb-4">Selected Work</h2>
+                <div class="h-1 w-20 bg-primary mx-auto rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-6 bg-gray-100 dark:bg-gray-800 aspect-[4/3]">
+                        <img alt="Fintech Dashboard Design"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTqwmec5bZv-UOyNWbbWak7OwrVsCGGgOLiB2s2xPn-PFuXonGOwwUtE7ivsXV0GeJSyZvCWIImhogYXUgrXFloU75UH22aIFkJ2utV5E8QRFYuJt-2LIeqsFAvvA-_PsypAQfwzln4nAzDS1IdHEgGdDPZ8NQ-LXyDS-0pV2SpSdpTpEPbGusDM9OReWXXixImkE-lQozZ7zlr4s5nzNSjp4Fq8yHR9jPbWxg4mJHMC-GIejTk-5_RS4rpGlvRDgGSQZsKDRr3tB1" />
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 bg-white dark:bg-black px-3 py-1 text-xs font-bold rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300">
+                            Fintech
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold mb-1 group-hover:text-primary transition-colors">
+                                Nova Finance</h3>
+                            <p class="text-gray-500 dark:text-gray-400">Web Design &amp; Development</p>
+                        </div>
+                        <span
+                            class="material-symbols-outlined text-gray-300 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </div>
+                <div class="group cursor-pointer md:mt-16">
+                    <div class="relative overflow-hidden rounded-2xl mb-6 bg-gray-100 dark:bg-gray-800 aspect-[4/3]">
+                        <img alt="E-commerce Fashion Store"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5VjbfLZgLGnrgNYz0AUkNIQx80GZ47r9vbLJnTa4VOOX4zX_z5TGoIfcpryXWzpaOoIOrRBb80cMkKZJEA8FNZnEejyMt-OtjW4t3ceTXSImiczzaydf8zgpSqgHMT-iuzUTFwztvlkT54GOprBKQD7f6c2LLJliq8Tn6wLgGi0DF90VXix2yMQEgdhheuN6z95Lo8aBLWuk7MRQueZHp62Q07cuFcptFKoIHlajuD7hggHkialp3w-sfNenWeW4NFrb3TtJkHrqQ" />
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 bg-white dark:bg-black px-3 py-1 text-xs font-bold rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300">
+                            E-Commerce
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold mb-1 group-hover:text-primary transition-colors">
+                                Luxe Apparel</h3>
+                            <p class="text-gray-500 dark:text-gray-400">Shopify Strategy &amp; Design</p>
+                        </div>
+                        <span
+                            class="material-symbols-outlined text-gray-300 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-2xl mb-6 bg-gray-100 dark:bg-gray-800 aspect-[4/3]">
+                        <img alt="Corporate Architecture Site"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLHwLKgn7lrk0jMpjixdqTuLTMpK3RjN_wHOdpcIuPpKM6-9a4OtXyJfGtfiSBXR9lYVbqxEpfGDZ3-pke6-CePbWvIhtqWxCwL4HUNpCIm6hTgWtE5jaLtMbCmRz7WhNO8OyVTUJQmB-fD8VcFW8mM4n2KqLbwm-ueLPS8agX5zCzKr00oafICEEQd6zAtsU4ZqsliOaGOiExMPoy3-wtPEBjWUyOqtzPWtrOT9DVs9dOmEkwEGg_0bR0mwl_amEfeb7PUsvwqRJN" />
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 bg-white dark:bg-black px-3 py-1 text-xs font-bold rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300">
+                            Architecture
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold mb-1 group-hover:text-primary transition-colors">
+                                Structura</h3>
+                            <p class="text-gray-500 dark:text-gray-400">Brand Identity &amp; Web</p>
+                        </div>
+                        <span
+                            class="material-symbols-outlined text-gray-300 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </div>
+                <div class="group cursor-pointer md:mt-16">
+                    <div class="relative overflow-hidden rounded-2xl mb-6 bg-gray-100 dark:bg-gray-800 aspect-[4/3]">
+                        <img alt="SaaS Analytics Platform"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5HSFJklxWAgJ9ZWWT-scEU9tKcsRkYQ5UTiWQFwKP5XVFpzIIgAJTny3Zl21Vyfj7Nyb-2VYmXSpQ75i_40mRzZjBTY72taJmG91BmYCsdvaeXCn2S2aOi_b1Zfd-zBvLVKX3GXMEKnF2vj5ZvoGNo3KgPCnDUvnw5l7lwXAHgOjt8nAhxFonMP-5ixIJlcSJAT9hOnz5voXdtHQrcrLguFAzZAFRoiJ52xz1I3KRmWF1sojgtfPgNrbOmm2sfQk_Pm-JquA6aodS" />
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300">
+                        </div>
+                        <div
+                            class="absolute top-4 right-4 bg-white dark:bg-black px-3 py-1 text-xs font-bold rounded-full opacity-0 group-hover:opacity-100 transition-opacity translate-y-2 group-hover:translate-y-0 duration-300">
+                            SaaS
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold mb-1 group-hover:text-primary transition-colors">
+                                Dataviz Inc.</h3>
+                            <p class="text-gray-500 dark:text-gray-400">Product Design &amp; React Dev</p>
+                        </div>
+                        <span
+                            class="material-symbols-outlined text-gray-300 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-20 text-center">
+                <a class="inline-flex items-center gap-2 text-sm font-semibold border-b-2 border-primary pb-1 hover:text-primary transition-colors"
+                    href="#portfolio">
+                    View All Projects
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-surface-light dark:bg-surface-dark" id="contact">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
+                <div>
+                    <h2 class="font-display text-4xl md:text-5xl font-bold mb-6">Let's build something <br /><span
+                            class="text-primary">extraordinary</span>.</h2>
+                    <p class="text-gray-600 dark:text-gray-400 text-lg mb-12">
+                        Ready to elevate your digital presence? Tell us about your project, and let's start the
+                        conversation.
+                    </p>
+                    <div class="space-y-8">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-white dark:bg-background-dark shadow-sm flex items-center justify-center text-primary flex-shrink-0">
+                                <span class="material-symbols-outlined text-xl">email</span>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">Email us</p>
+                                <a class="text-lg font-bold hover:text-primary transition-colors"
+                                    href="mailto:hello@martydigitals.com">hello@martydigitals.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-white dark:bg-background-dark shadow-sm flex items-center justify-center text-primary flex-shrink-0">
+                                <span class="material-symbols-outlined text-xl">call</span>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">Call us</p>
+                                <a class="text-lg font-bold hover:text-primary transition-colors"
+                                    href="tel:+15550123456">+1 (555) 012-3456</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-10 h-10 rounded-full bg-white dark:bg-background-dark shadow-sm flex items-center justify-center text-primary flex-shrink-0">
+                                <span class="material-symbols-outlined text-xl">place</span>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-500 dark:text-gray-400 mb-1">Visit us</p>
+                                <p class="text-lg font-bold">123 Design District<br />New York, NY 10012</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="bg-white dark:bg-background-dark p-8 md:p-10 rounded-2xl shadow-2xl shadow-gray-200/50 dark:shadow-none border border-gray-100 dark:border-gray-800">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-sm font-medium text-gray-900 dark:text-gray-300"
+                                    for="name">Name</label>
+                                <input
+                                    class="w-full bg-gray-50 dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent dark:text-white transition-all"
+                                    id="email" placeholder="john@company.com" type="email" />
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-medium text-gray-900 dark:text-gray-300"
+                                for="subject">Subject</label>
+                            <select
+                                class="w-full bg-gray-50 dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent dark:text-white transition-all"
+                                id="subject">
+                                <option>Web Design Project</option>
+                                <option>SEO Optimization</option>
+                                <option>Development Inquiry</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-medium text-gray-900 dark:text-gray-300"
+                                for="message">Message</label>
+                            <textarea
+                                class="w-full bg-gray-50 dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent dark:text-white transition-all"
+                                id="message" placeholder="Tell us about your project..." rows="4"></textarea>
+                        </div>
+                        <button
+                            class="w-full bg-primary text-black font-bold py-4 rounded-lg hover:bg-primary-hover transition-colors shadow-lg shadow-yellow-500/20"
+                            type="submit">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white pt-24 pb-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 mb-20">
+                <div class="lg:col-span-4 space-y-8">
+                    <a class="flex items-center gap-3" href="#">
+                        <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center text-black">
+                            <span class="material-symbols-outlined font-bold text-2xl">bolt</span>
+                        </div>
+                        <span class="font-display font-bold text-2xl tracking-tight text-white">Marty Digitals</span>
+                    </a>
+                    <p class="text-gray-400 text-base leading-relaxed max-w-sm">
+                        Creating digital masterpieces that bridge the gap between imagination and reality. We build
+                        business engines designed to grow with you.
+                    </p>
+                    <div class="space-y-4 pt-4">
+                        <div class="flex items-center gap-3 text-gray-400 group">
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-900 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                                <span class="material-symbols-outlined text-sm">place</span>
+                            </div>
+                            <span class="text-sm">123 Design District, NY 10012</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-gray-400 group">
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-900 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-black transition-colors">
+                                <span class="material-symbols-outlined text-sm">email</span>
+                            </div>
+                            <a class="text-sm hover:text-white transition-colors"
+                                href="mailto:hello@martydigitals.com">hello@martydigitals.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-2">
+                    <h4 class="font-bold text-lg mb-6 text-white">Services</h4>
+                    <ul class="space-y-4 text-sm text-gray-400 font-medium">
+                        <li><a class="hover:text-primary transition-colors" href="#">UI/UX Design</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Web Development</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">SEO Optimization</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Brand Strategy</a></li>
+                    </ul>
+                </div>
+                <div class="lg:col-span-2">
+                    <h4 class="font-bold text-lg mb-6 text-white">Company</h4>
+                    <ul class="space-y-4 text-sm text-gray-400 font-medium">
+                        <li><a class="hover:text-primary transition-colors" href="#">About Us</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Case Studies</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="lg:col-span-4">
+                    <h4 class="font-bold text-lg mb-6 text-white">Stay Updated</h4>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">Latest design trends and digital insights
+                        directly to your inbox.</p>
+                    <form class="space-y-4">
+                        <div class="flex">
+                            <input
+                                class="bg-zinc-900 border border-zinc-800 text-white px-4 py-3 rounded-l-lg w-full focus:outline-none focus:border-primary text-sm transition-colors placeholder-gray-600"
+                                placeholder="Enter your email" type="email" />
+                            <button
+                                class="bg-primary text-black px-6 py-3 rounded-r-lg font-bold hover:bg-primary-hover transition-colors">
+                                Join
+                            </button>
+                        </div>
+                    </form>
+                    <div class="mt-8 flex gap-4">
+                        <a class="w-10 h-10 bg-zinc-900 rounded-full flex items-center justify-center text-gray-400 hover:bg-primary hover:text-black transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined text-lg">public</span>
+                        </a>
+                        <a class="w-10 h-10 bg-zinc-900 rounded-full flex items-center justify-center text-gray-400 hover:bg-primary hover:text-black transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined text-lg">share</span>
+                        </a>
+                        <a class="w-10 h-10 bg-zinc-900 rounded-full flex items-center justify-center text-gray-400 hover:bg-primary hover:text-black transition-all"
+                            href="#">
+                            <span class="material-symbols-outlined text-lg">rss_feed</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-zinc-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">© 2023 Marty Digitals Agency. All rights reserved.</p>
+                <div class="flex gap-6 text-sm text-gray-500">
+                    <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+                    <a class="hover:text-white transition-colors" href="#">Terms of Service</a>
+                    <a class="hover:text-white transition-colors" href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu functionality
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            if (mobileMenu.classList.contains('active')) {
+                menuIcon.textContent = 'close';
+                document.body.style.overflow = 'hidden';
+            } else {
+                menuIcon.textContent = 'menu';
+                document.body.style.overflow = '';
+            }
+        });
+
+        // Close menu when clicking on links
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                menuIcon.textContent = 'menu';
+                document.body.style.overflow = '';
+            });
+        });
+    </script>
+
+</body>
+
+</html>
